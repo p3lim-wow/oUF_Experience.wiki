@@ -1,0 +1,22 @@
+h2. Description
+
+oUF_Experience displays the current player experience as a statusbar.
+
+
+h2. Optional sub-elements
+
+h3. Rested
+
+A background-layered bar to display the exhaustion the player currently have.
+The layering is handled by the element.
+
+
+h2. Supported callbacks/hooks
+
+* @Experience.PreUpdate(Experience, unit)@
+* @Experience.Override(self, event, unit)@
+* @Experience.PostUpdate(Experience, unit, min, max)@
+
+h2. Example
+
+<script src="http://gist.github.com/623154.js"> </script>
