@@ -1,5 +1,3 @@
-h2. Description
-
 oUF_Experience displays the current player experience as a statusbar.
 
 
@@ -10,12 +8,22 @@ h3. Rested
 A background-layered bar to display the exhaustion the player currently have.
 The layering is handled by the element.
 
+h3. Tags
+
+A few basic tags are included:
+* [curxp] - Current experience of the player or pet
+* [maxxp] - Maximum experience of the player or pet
+* [perxp] - Percentage experience of the player or pet
+* [currested] - Current rested of the player
+* [perrested] - Percentage rested of the player
+
 
 h2. Supported callbacks/hooks
 
 * @Experience.PreUpdate(Experience, unit)@
 * @Experience.Override(self, event, unit)@
 * @Experience.PostUpdate(Experience, unit, min, max)@
+
 
 h2. Example
 
