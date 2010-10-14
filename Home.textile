@@ -25,7 +25,7 @@ h2. Supported callbacks/hooks
 * @Experience.PostUpdate(Experience, unit, min, max)@
 
 
-h2. Notes:
+h2. Notes
 
 Rested bar *must* be parented to Experience if used
 Backgrounds/Backdrops and such *must* be parented to Rested if used
