@@ -26,6 +26,7 @@ h2. Supported callbacks/hooks
 
 
 h2. Notes:
+
 Rested bar *must* be parented to Experience if used
 Backgrounds/Backdrops and such *must* be parented to Rested if used
 
