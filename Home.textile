@@ -35,22 +35,27 @@ h2. Example
 
 ```lua
 	-- Position and size
-	local Reputation = CreateFrame('StatusBar', nil, self)
-	Reputation:SetPoint('BOTTOM', 0, -50)
-	Reputation:SetHeight(20)
-	Reputation:SetWidth(200)
+	local Experience = CreateFrame('StatusBar', nil, self)
+	Experience:SetPoint('BOTTOM', 0, -50)
+	Experience:SetHeight(20)
+	Experience:SetWidth(200)
+
+	-- Position and size the Rested background-bar
+	local Rested = CreateFrame('StatusBar', nil, Experience)
+	Rested:SetAllPoints(Experience)
 
 	-- Text display
-	local Value = Reputation:CreateFontString(nil, 'OVERLAY')
-	Value:SetAllPoints(Reputation)
+	local Value = Experience:CreateFontString(nil, 'OVERLAY')
+	Value:SetAllPoints(Experience)
 	Value:SetFontObject(GameFontHighlight)
-	self:Tag(Value, '[currep] / [maxrep]')
+	self:Tag(Value, '[curxp] / [maxxp]')
 
 	-- Add a background
-	local bg = Reputation:CreateTexture(nil, 'BACKGROUND')
-	bg:SetAllPoints(Reputation)
+	local bg = Rested:CreateTexture(nil, 'BACKGROUND')
+	bg:SetAllPoints(Experience)
 	bg:SetTexture[[Interface\ChatFrame\ChatFrameBackground]]
 
 	-- Register it with oUF
-	self.Reputation = Reputation
+	self.Experience = Experience
+	self.Experience.Rested = Rested
 ```
