@@ -33,4 +33,24 @@ Backgrounds/Backdrops and such *must* be parented to Rested if used
 
 h2. Example
 
-<script src="http://gist.github.com/623154.js"> </script>
+```lua
+	-- Position and size
+	local Reputation = CreateFrame('StatusBar', nil, self)
+	Reputation:SetPoint('BOTTOM', 0, -50)
+	Reputation:SetHeight(20)
+	Reputation:SetWidth(200)
+
+	-- Text display
+	local Value = Reputation:CreateFontString(nil, 'OVERLAY')
+	Value:SetAllPoints(Reputation)
+	Value:SetFontObject(GameFontHighlight)
+	self:Tag(Value, '[currep] / [maxrep]')
+
+	-- Add a background
+	local bg = Reputation:CreateTexture(nil, 'BACKGROUND')
+	bg:SetAllPoints(Reputation)
+	bg:SetTexture[[Interface\ChatFrame\ChatFrameBackground]]
+
+	-- Register it with oUF
+	self.Reputation = Reputation
+```
