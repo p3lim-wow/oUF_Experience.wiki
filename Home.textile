@@ -27,8 +27,9 @@ h2. Supported callbacks/hooks
 
 h2. Notes
 
-Rested bar *must* be parented to Experience if used
-Backgrounds/Backdrops and such *must* be parented to Rested if used
+- Remember to set the plug-in as an optional dependency for the layout
+- Rested bar *must* be parented to Experience if used
+- Backgrounds/Backdrops and such *must* be parented to Rested if used
 
 
 h2. Example
