@@ -32,7 +32,7 @@ h2. Notes
 - Remember to set the plug-in as an optional dependency for the layout
 - Rested bar *must* be parented to Experience if used
 - Backgrounds/Backdrops and such *must* be parented to Rested if used
-- Displaying honor is done from the TalentUI, and is only available at max level
+- Enabling honor-tracking is done from the TalentUI, and is only available at max level
 
 
 h2. Example
