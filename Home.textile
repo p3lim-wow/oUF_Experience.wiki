@@ -1,27 +1,29 @@
-oUF_Experience displays the current player experience as a statusbar.
+oUF_Experience displays the current player experience or honor as a statusbar.
 
 
-h2. Optional sub-elements
+h2. Experience bar
 
-h3. Rested
+A statusbar which displays the player's current experience or honor until the next level.
 
-A background-layered bar to display the exhaustion the player currently have.
-The layering is handled by the element.
+h3. Rested bar
+
+A background-layered statusbar which displays the exhaustion the player currently have.
 
 h3. Tags
 
 A few basic tags are included:
-* [curxp] - Current experience of the player
-* [maxxp] - Maximum experience of the player
-* [perxp] - Percentage experience of the player
-* [currested] - Current rested of the player
-* [perrested] - Percentage rested of the player
+* [curxp] - Current experience/honor of the player
+* [maxxp] - Maximum experience/honor of the player
+* [perxp] - Percentage experience/honor of the player
+* [currested] - Current rested experience/honor of the player
+* [perrested] - Percentage rested experience/honor of the player
 
 
-h2. Supported callbacks/hooks
+h3. Supported callbacks/hooks
 
 * @Experience.PreUpdate(Experience, unit)@
 * @Experience.Override(self, event, unit)@
+* @Experience.OverrideUpdateColor(element, showHonor)@
 * @Experience.PostUpdate(Experience, unit, min, max)@
 
 
@@ -30,6 +32,7 @@ h2. Notes
 - Remember to set the plug-in as an optional dependency for the layout
 - Rested bar *must* be parented to Experience if used
 - Backgrounds/Backdrops and such *must* be parented to Rested if used
+- Displaying honor is done from the TalentUI, and is only available at max level
 
 
 h2. Example
