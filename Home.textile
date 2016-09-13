@@ -24,7 +24,7 @@ h3. Supported callbacks/hooks
 * @Experience.PreUpdate(Experience, unit)@
 * @Experience.Override(self, event, unit)@
 * @Experience.OverrideVisibility(self, event, unit)@
-* @Experience.OverrideUpdateColor(element, showHonor)@
+* @Experience.OverrideUpdateColor(Experience, showHonor)@
 * @Experience.PostUpdate(Experience, unit, cur, max, level, showHonor)@
 
 
