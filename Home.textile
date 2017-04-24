@@ -12,11 +12,11 @@ A background-layered statusbar which displays the exhaustion the player currentl
 h3. Tags
 
 A few basic tags are included:
-* [curxp] - Current experience/honor of the player
-* [maxxp] - Maximum experience/honor of the player
-* [perxp] - Percentage experience/honor of the player
-* [currested] - Current rested experience/honor of the player
-* [perrested] - Percentage rested experience/honor of the player
+* [experience:cur] - Current experience/honor of the player
+* [experience:max] - Maximum experience/honor of the player
+* [experience:per] - Percentage experience/honor of the player
+* [experience:currested] - Current rested experience/honor of the player
+* [experience:perrested] - Percentage rested experience/honor of the player
 
 
 h3. Supported callbacks/hooks
