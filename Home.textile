@@ -11,7 +11,7 @@ h3. Rested bar
 
 A background-layered statusbar which displays the exhaustion the player currently have.
 
-h3. Tags
+h2. Tags
 
 A few basic tags are included:
 * [experience:cur] - Current experience/honor of the player
