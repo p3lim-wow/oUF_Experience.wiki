@@ -5,6 +5,8 @@ h2. Experience bar
 
 A statusbar which displays the player's current experience or honor until the next level.
 
+h2. Optional sub-elements
+
 h3. Rested bar
 
 A background-layered statusbar which displays the exhaustion the player currently have.
