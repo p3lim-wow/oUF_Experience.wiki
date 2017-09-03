@@ -62,7 +62,7 @@ h2. Example
 	local Value = Experience:CreateFontString(nil, 'OVERLAY')
 	Value:SetAllPoints(Experience)
 	Value:SetFontObject(GameFontHighlight)
-	self:Tag(Value, '[curxp] / [maxxp]')
+	self:Tag(Value, '[experience:cur] / [experience:max]')
 
 	-- Add a background
 	local bg = Rested:CreateTexture(nil, 'BACKGROUND')
