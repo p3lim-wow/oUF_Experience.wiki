@@ -7,18 +7,24 @@ A statusbar which displays the player's current experience or honor until the ne
 
 h2. Optional sub-elements
 
-h3. Rested bar
+h4. Rested bar
 
 A background-layered statusbar which displays the exhaustion the player currently have.
+
+h2. Options
+
+* @inAlpha@ - Alpha used when mouse is over the element (defaults to @1@)
+* @outAlpha@ - Alpha used when mouse is outside the element (defaults to @1@)
+* @tooltipAnchor@ - Anchor for the tooltip (defaults to @ANCHOR_BOTTOMRIGHT@)
 
 h2. Tags
 
 A few basic tags are included:
-* [experience:cur] - Current experience/honor of the player
-* [experience:max] - Maximum experience/honor of the player
-* [experience:per] - Percentage experience/honor of the player
-* [experience:currested] - Current rested experience/honor of the player
-* [experience:perrested] - Percentage rested experience/honor of the player
+* @[experience:cur]@ - Current experience/honor of the player
+* @[experience:max]@ - Maximum experience/honor of the player
+* @[experience:per]@ - Percentage experience/honor of the player
+* @[experience:currested]@ - Current rested experience/honor of the player
+* @[experience:perrested]@ - Percentage rested experience/honor of the player
 
 
 h3. Supported callbacks/hooks
@@ -28,6 +34,7 @@ h3. Supported callbacks/hooks
 * @Experience.OverrideVisibility(self, event, unit)@
 * @Experience.OverrideUpdateColor(Experience, showHonor)@
 * @Experience.PostUpdate(Experience, unit, cur, max, level, showHonor)@
+* @Reputation.UpdateTooltip(Experience)@
 
 
 h2. Notes
@@ -46,6 +53,7 @@ h2. Example
 	Experience:SetPoint('BOTTOM', 0, -50)
 	Experience:SetHeight(20)
 	Experience:SetWidth(200)
+	Experience:EnableMouse(true) -- Enable mouse support for tooltips/fading
 
 	-- Position and size the Rested background-bar
 	local Rested = CreateFrame('StatusBar', nil, Experience)
