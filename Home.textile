@@ -1,13 +1,12 @@
 oUF_Experience displays the current player experience or honor as a statusbar.
 
+h2. Widgets
 
-h2. Experience bar
+h4. @Experience@
 
 A statusbar which displays the player's current experience or honor until the next level.
 
-h2. Optional sub-elements
-
-h4. @Rested bar@
+h4. @Experience.Rested@ (optional sub-element)
 
 A background-layered statusbar which displays the exhaustion the player currently have.
 
