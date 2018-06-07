@@ -37,7 +37,7 @@ h3. Supported callbacks/hooks
 * @Experience.Override(self, event, unit)@
 * @Experience.OverrideVisibility(self, event, unit)@
 * @Experience.OverrideUpdateColor(Experience, isHonor, isRested)@
-* @Experience.PostUpdate(Experience, unit, cur, max, level, isHonor)@
+* @Experience.PostUpdate(Experience, unit, cur, max, rested, level, isHonor)@
 * @Reputation.UpdateTooltip(Experience)@
 
 h2. Notes
