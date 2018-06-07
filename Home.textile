@@ -14,6 +14,7 @@ h2. Options
 
 * @inAlpha@ - Alpha used when mouse is over the element (defaults to @1@)
 * @outAlpha@ - Alpha used when mouse is outside the element (defaults to @1@)
+* @restedAlpha@ - Alpha used for the Rested widget (defaults to @0.15@)
 * @tooltipAnchor@ - Anchor for the tooltip (defaults to @ANCHOR_BOTTOMRIGHT@)
 
 h2. Tags
@@ -38,10 +39,12 @@ h3. Supported callbacks/hooks
 
 h2. Notes
 
-- Remember to set the plug-in as an optional dependency for the layout
-- Rested bar *must* be parented to Experience if used
-- Backgrounds/Backdrops and such *must* be parented to Rested if used
-- Enabling honor-tracking is done from the TalentUI, and is only available at max level
+* Remember to set the plug-in as an optional dependency for the layout
+* Rested bar *must* be parented to Experience if used
+* Backgrounds/Backdrops and such *must* be parented to Rested if used
+* Enabling honor-tracking is done from the TalentUI, and is only available at max level
+* *Coloring logic changed in 70300.24-Release* to properly mimic the stock UI
+** To revert to previous logic and colors, see "this example":https://github.com/p3lim-wow/oUF_P3lim/commit/3aede767398c7e0f30a26536fa9e299ade209465.
 
 
 h2. Example
