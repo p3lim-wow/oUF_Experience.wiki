@@ -2,6 +2,7 @@
 
 Called before the element has been updated.
 
+- `self` - the Experience element
 - `unit` - the unit for which the update has been triggered _(string)_
 
 
