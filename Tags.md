@@ -6,4 +6,4 @@ A few basic tags are included:
 - `[experience:currested]` - the player's current exhaustion
 - `[experience:perrested]` - the player's percentage of exhaustion
 
-See the [Examples](../#example-implementation) section on how to use the tags.
+See the [Examples](./#example-implementation) section on how to use the tags.
